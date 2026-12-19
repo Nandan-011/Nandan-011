@@ -31,7 +31,6 @@
   <rect width="1180" height="380" rx="24" fill="url(#glowSkyD)"/>
   <rect x="1" y="1" width="1178" height="378" rx="23" fill="none" stroke="#1E293B" stroke-width="1.5"/>
 
-  <!-- stars -->
   <g fill="#A78BFA">
     <circle cx="180" cy="70" r="2.5" opacity="0.7"><animate attributeName="opacity" values="0.3;1;0.3" dur="4s" repeatCount="indefinite"/></circle>
     <circle cx="1010" cy="300" r="3" opacity="0.6"><animate attributeName="opacity" values="0.4;1;0.4" dur="5.5s" repeatCount="indefinite"/></circle>
@@ -43,7 +42,6 @@
     <circle cx="520" cy="52" r="1.8" opacity="0.5"><animate attributeName="opacity" values="0.2;0.8;0.2" dur="5s" repeatCount="indefinite"/></circle>
   </g>
 
-  <!-- terminal card -->
   <g transform="translate(760,96)">
     <rect width="330" height="200" rx="14" fill="#0F1B33" stroke="#243352" stroke-width="1.5"/>
     <rect width="330" height="34" rx="14" fill="#12213D"/>

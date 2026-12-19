@@ -26,13 +26,11 @@
     </linearGradient>
   </defs>
 
-  <!-- backdrop -->
   <rect width="1180" height="380" rx="24" fill="url(#sky)"/>
   <rect width="1180" height="380" rx="24" fill="url(#glowPurple)"/>
   <rect width="1180" height="380" rx="24" fill="url(#glowSky)"/>
   <rect x="1" y="1" width="1178" height="378" rx="23" fill="none" stroke="#BAE6FD" stroke-width="1.5"/>
 
-  <!-- floating particles -->
   <g fill="#8B5CF6">
     <circle cx="180" cy="70" r="3" opacity="0.5">
       <animate attributeName="cy" values="70;54;70" dur="6s" repeatCount="indefinite"/>
@@ -56,7 +54,6 @@
     </circle>
   </g>
 
-  <!-- terminal card (right) -->
   <g transform="translate(760,96)">
     <rect width="330" height="200" rx="14" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.5"/>
     <rect width="330" height="34" rx="14" fill="#F1F5F9"/>
@@ -75,13 +72,11 @@
     </g>
   </g>
 
-  <!-- name + tagline (left) -->
   <text x="70" y="150" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="72" font-weight="800" fill="url(#nameGrad)">Nandan</text>
   <rect x="72" y="168" width="300" height="5" rx="2.5" fill="url(#rule)"/>
   <text x="72" y="210" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="24" font-weight="600" fill="#334155">Software &amp; AI/ML Engineer</text>
   <text x="72" y="244" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#64748B">Full-stack web · Machine learning · Clean, shipped code</text>
 
-  <!-- chips -->
   <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">
     <g transform="translate(72,272)">
       <rect width="150" height="30" rx="15" fill="#FFFFFF" stroke="#BAE6FD"/>

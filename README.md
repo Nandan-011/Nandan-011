@@ -1,19 +1,3 @@
-<!--
-  ============================================================
-  GitHub Profile README  —  Nandan-011
-  Theme: light sky-blue + soft purple, clean & recruiter-first
-  Japan/Japanese references intentionally excluded.
-  Every stat/badge below reflects real, verifiable data.
-  ============================================================
-  BEFORE COMMITTING:
-   1. Upload banner-light.svg + banner-dark.svg to this repo
-      (root or /assets). The <picture> block picks light/dark automatically.
-   2. Add a snake.svg workflow (see checklist) or delete the snake block.
-   Your circular profile photo = your GitHub account AVATAR (Settings > Profile).
-   GitHub auto-crops it to a circle on your profile page — nothing to add here.
--->
-
-<!-- ================= HERO BANNER ================= -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
@@ -29,7 +13,6 @@
   <img src="https://komarev.com/ghpvc/?username=Nandan-011&style=for-the-badge&color=0EA5E9&label=PROFILE+VIEWS" alt="Profile views">
 </p>
 
-<!-- ================= INTRO ================= -->
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="26"> Hi, I'm Nandan
 
 <p>
@@ -56,7 +39,6 @@ class Nandan:
 
 <br>
 
-<!-- ================= TECH STACK ================= -->
 ## 🛠️ Tech Stack
 
 **Languages**
@@ -89,7 +71,45 @@ class Nandan:
 
 <br>
 
-<!-- ================= FEATURED PROJECTS ================= -->
+## 🤖 AI Engineering Projects
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### Bilingual Support RAG
+Help-center assistant that answers in **Japanese or English** with numbered citations. Hybrid retrieval (dense + BM25, RRF), Japanese-aware chunking, retrieval eval.
+
+`Python` · `FastAPI` · `Claude API` · `RAG`
+
+[**→ View Repo**](https://github.com/Nandan-011/bilingual-support-rag)
+
+</td>
+<td width="33%" valign="top">
+
+### Mochi Support Bot
+E-commerce support agent that **calls real backend tools** (orders, tracking, returns, human handoff) with a hand-written tool-use loop. Same tools exposed as an **MCP server**.
+
+`Python` · `Tool use` · `MCP` · `SQLite`
+
+[**→ View Repo**](https://github.com/Nandan-011/mochi-support-bot)
+
+</td>
+<td width="33%" valign="top">
+
+### Receipt Extractor + Evals
+Turns Japanese receipt OCR text into **schema-validated JSON** and measures accuracy per field on 160 labelled receipts, with a CI gate.
+
+`Python` · `Pydantic` · `Structured outputs` · `Evals`
+
+[**→ View Repo**](https://github.com/Nandan-011/japan-receipt-extractor)
+
+</td>
+</tr>
+</table>
+
+<br>
+
 ## 🚀 Featured Projects
 
 <table>
@@ -101,7 +121,7 @@ Browser-based NLP screener built from scratch with **TF-IDF vectorization + cosi
 
 `JavaScript` · `TF-IDF` · `PDF.js`
 
-[**→ View Repo**](https://github.com/Nandan-011)
+[**→ View Repo**](https://github.com/Nandan-011/Resume-Matching-System-with-TF-and-IDF)
 
 </td>
 <td width="50%" valign="top">
@@ -111,7 +131,7 @@ Full-stack platform for coding & HR practice. Sandboxed code evaluator using Nod
 
 `React` · `Node` · `Express` · `MongoDB` · `JWT`
 
-[**→ View Repo**](https://github.com/Nandan-011)
+[**→ View Repo**](https://github.com/Nandan-011/Interview_Preparation_Platform)
 
 </td>
 </tr>
@@ -122,8 +142,6 @@ Full-stack platform for coding & HR practice. Sandboxed code evaluator using Nod
 Fine-tuned **MobileNetV2** on a 54,000-image dataset across **38 disease classes**; returns top-3 predictions with confidence scores.
 
 `Python` · `TensorFlow` · `Keras` · `MobileNetV2`
-
-[**→ View Repo**](https://github.com/Nandan-011)
 
 </td>
 <td width="50%" valign="top">
@@ -141,40 +159,38 @@ Responsive, animated portfolio site — designed, built, and deployed live on Ve
 
 <br>
 
-<!-- ================= EXPERIENCE & RESEARCH ================= -->
 ## 💼 Experience &nbsp;·&nbsp; 🔬 Research
 
-**Salesforce Developer Intern** — *SRM University AP (on-campus)* · Jun–Aug 2024
+**Salesforce Developer Intern** — *SmartBridge (Salesforce Partner), with AICTE* · May–Jul 2025 · 8-week virtual
 > Built Lightning Web Components for CRM dashboards, wrote Apex classes/triggers with **75%+ test coverage**, queried data via SOQL/SOSL, and automated three business processes with Flows & Process Builder.
 
-**Co-author — PSF-Aware U-Net** · *ICA2S 2025 (Scopus-indexed), submitted*
-> Deep-learning framework that removes cosmic-ray artifacts from Hubble Space Telescope images — **99.14% F1**, **98.32% IoU** on 330 HST frames. My contribution: experimental methodology and evaluation setup.
+**PSF-Aware U-Net** · *research paper (team of five), not yet submitted*
+> Deep-learning framework that removes cosmic-ray artifacts from Hubble Space Telescope images — **99.14% F1** on 330 HST frames. My contribution: experimental methodology and evaluation setup.
 
 <br>
 
-<!-- ================= CERTIFICATIONS ================= -->
 ## 📜 Certifications
 
 | Certification | Issuer | Verify |
 |---|---|---|
 | **Oracle Certified Professional, Java SE 17 Developer** | Oracle | `ID: 327940966OCPJSE17` |
+| **Oracle Agentic AI Foundations Associate** | Oracle | Aug 2026 |
 | **MongoDB Associate Developer** | MongoDB, Inc. | Verified on Credly |
+| **Salesforce Developer with Agentblazer Champion** | SmartBridge (Salesforce Partner) with AICTE | `ID: VIP-SDWAC-2025-3168` |
 
 <br>
 
-<!-- ================= FUN FACT ================= -->
 ## 💡 Fun Fact
 
 > I built a full **NLP resume screener that runs entirely in the browser** — no backend, no ML libraries — just TF-IDF and cosine similarity written from scratch. I like understanding things from first principles, not just importing them.
 
 <br>
 
-<!-- ================= GITHUB ANALYTICS ================= -->
 ## 📊 GitHub Analytics
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nandan-011&show_icons=true&hide_border=true&title_color=0EA5E9&icon_color=8B5CF6&text_color=334155&bg_color=F0F9FF" alt="stats">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Nandan-011&hide_border=true&background=F0F9FF&stroke=8B5CF6&ring=0EA5E9&fire=8B5CF6&currStreakLabel=0EA5E9&sideNums=334155&currStreakNum=334155&dates=64748B&sideLabels=334155" alt="streak">
+  <img height="165" src="https://streak-stats.demolab.com/?user=Nandan-011&hide_border=true&background=F0F9FF&stroke=8B5CF6&ring=0EA5E9&fire=8B5CF6&currStreakLabel=0EA5E9&sideNums=334155&currStreakNum=334155&dates=64748B&sideLabels=334155" alt="streak">
 </p>
 
 <p align="center">
@@ -185,14 +201,12 @@ Responsive, animated portfolio site — designed, built, and deployed live on Ve
   <img src="https://github-profile-trophy.vercel.app/?username=Nandan-011&theme=flat&no-frame=true&column=7&margin-w=8&title_color=0EA5E9" alt="trophies">
 </p>
 
-<!-- Contribution snake — requires the snk GitHub Action (see checklist). Delete this block if you skip it. -->
 <p align="center">
   <img src="https://raw.githubusercontent.com/Nandan-011/Nandan-011/output/github-contribution-grid-snake.svg" alt="snake animation">
 </p>
 
 <br>
 
-<!-- ================= CONNECT ================= -->
 ## 🤝 Connect
 
 <p align="center">

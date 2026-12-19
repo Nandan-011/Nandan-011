@@ -1,9 +1,3 @@
-# .github/workflows/snake.yml
-# Generates the contribution-snake animation used in your README.
-# Put this file at:  Nandan-011/Nandan-011/.github/workflows/snake.yml
-# It runs every 12h (and on manual trigger) and pushes the SVGs to the `output` branch.
-# Your README already points at:
-#   https://raw.githubusercontent.com/Nandan-011/Nandan-011/output/github-contribution-grid-snake.svg
 
 name: Generate Snake Animation
 
